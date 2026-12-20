@@ -6,6 +6,7 @@ Her klasör, kitaptaki bir bölümün çalışan projesidir.
 |---|---|---|
 | 1 | `bolum-01-duz-javascript` | React'siz beğeni sayacı (`index.html` dosyasını açın) |
 | 1 | `bolum-01-merhaba-react` | İlk React projesi |
+| 2 | `bolum-02-profil-karti` | JSX, component ve props ile ekip sayfası |
 
 React projelerini çalıştırmak için klasörün içinde:
 
@@ -13,3 +14,9 @@ React projelerini çalıştırmak için klasörün içinde:
 npm install
 npm run dev
 ```
+
+Komutlar Windows, macOS ve Linux'ta aynıdır.
+
+## Lisans
+
+Kitabın kodları [MIT lisansıyla](LICENSE) yayımlanmıştır: Kendi projelerinizde, ticari olanlar da dahil, telif satırını koruyarak serbestçe kullanabilir, değiştirebilir ve dağıtabilirsiniz.
