@@ -1,0 +1,12 @@
+.title {
+  margin: 1.25rem 0 0.25rem;
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+}
