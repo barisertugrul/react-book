@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2937;
+  background: #f1f5f9;
+}
+
+.card {
+  max-width: 24rem;
+  margin: 4rem auto;
+  padding: 2rem;
+  text-align: center;
+  background: white;
+  border-radius: 1rem;
+}
+
+#count {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font: inherit;
+}
