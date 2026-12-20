@@ -1,0 +1,17 @@
+.box {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 1rem;
+}
+
+.count {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}

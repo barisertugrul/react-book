@@ -7,6 +7,7 @@ Her klasör, kitaptaki bir bölümün çalışan projesidir.
 | 1 | `bolum-01-duz-javascript` | React'siz beğeni sayacı (`index.html` dosyasını açın) |
 | 1 | `bolum-01-merhaba-react` | İlk React projesi |
 | 2 | `bolum-02-profil-karti` | JSX, component ve props ile ekip sayfası |
+| 3 | `bolum-03-sayac` | State ile sayaçlar ve günlük takip ekranı |
 
 React projelerini çalıştırmak için klasörün içinde:
 
