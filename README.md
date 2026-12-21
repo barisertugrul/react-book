@@ -8,6 +8,7 @@ Her klasör, kitaptaki bir bölümün çalışan projesidir.
 | 1 | `bolum-01-merhaba-react` | İlk React projesi |
 | 2 | `bolum-02-profil-karti` | JSX, component ve props ile ekip sayfası |
 | 3 | `bolum-03-sayac` | State ile sayaçlar ve günlük takip ekranı |
+| 4 | `bolum-04-vki` | Olaylar ve kontrollü input ile VKİ hesaplayıcı |
 
 React projelerini çalıştırmak için klasörün içinde:
 
