@@ -1,0 +1,35 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.watched {
+  color: #64748b;
+  text-decoration: line-through;
+}
+
+.year {
+  color: #64748b;
+}
+
+.badge {
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 1rem;
+}
