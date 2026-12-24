@@ -1,0 +1,35 @@
+.card {
+  padding: 1.5rem;
+  background: white;
+  border-radius: 1rem;
+}
+
+.card h2 {
+  margin: 1.25rem 0 0;
+  font-size: 1.25rem;
+}
+
+.task {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.time {
+  margin: 0 0 1rem;
+  font-size: 4rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.completed {
+  margin: 1.25rem 0 0;
+  color: #64748b;
+}

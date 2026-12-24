@@ -1,4 +1,4 @@
-# React'e Giriş: kitap kodları
+# React'e Giriş: Kitap kodları
 
 Her klasör, kitaptaki bir bölümün çalışan projesidir.
 
@@ -11,6 +11,8 @@ Her klasör, kitaptaki bir bölümün çalışan projesidir.
 | 4 | `bolum-04-vki` | Olaylar ve kontrollü input ile VKİ hesaplayıcı |
 | 5 | `bolum-05-film-listesi` | Listeler, koşullu render ve state'i yukarı taşıma ile film listesi |
 | 5 | `bolum-05-skor-tahtasi` | Bölüm 3'teki alıştırmanın çözümü: ortak sıfırlamalı skor tahtası |
+| 6 | `bolum-06-canli-saat` | `useEffect` ve temizlik ile canlı saat |
+| 6 | `bolum-06-pomodoro` | `useEffect` ve `useRef` ile Pomodoro zamanlayıcısı |
 
 React projelerini çalıştırmak için klasörün içinde:
 
