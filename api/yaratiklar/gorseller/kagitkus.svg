@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kâğıtkuş</title>
+  <ellipse cx="116" cy="216" rx="50" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M104 176v36H90M136 172v40h-14" stroke-width="6" stroke="#f0913a"/>
+  <path d="M150 120l74-74-10 96z" fill="#a9cdea"/>
+  <path d="M48 88l62 88h52l56-34-68-22-40 16z" fill="#fff"/>
+  <path d="M106 142l12-114 60 100z" fill="#cfe6f7"/><path d="M118 28l-2 100 62 0z" fill="#a9cdea"/>
+  <path d="M48 88l28-34 34 26v68z" fill="#fff"/>
+  <path d="M52 84L18 98l38 6z" fill="#f4b942"/>
+  <circle cx="78" cy="84" r="8" fill="#2f2a44" stroke="none"/><circle cx="81" cy="81" r="2.6" fill="#fff" stroke="none"/>
+  <ellipse cx="90" cy="102" rx="8" ry="5" fill="#f5b5c0" stroke="none"/>
+  <path d="M110 176l24-22 28 22z" fill="#cfe6f7"/>
+</svg>

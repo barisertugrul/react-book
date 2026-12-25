@@ -1,0 +1,11 @@
+{
+  "id": 16,
+  "slug": "damlagoz",
+  "name": "Damlagöz",
+  "type": "Yağmur",
+  "image": "gorseller/damlagoz.svg",
+  "heightCm": 24,
+  "weightKg": 0.5,
+  "likes": "Pencere camı",
+  "description": "Tek gözüyle her şeyi görür. Camdan aşağı kayma yarışlarının şampiyonudur."
+}

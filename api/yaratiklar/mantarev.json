@@ -1,0 +1,11 @@
+{
+  "id": 17,
+  "slug": "mantarev",
+  "name": "Mantarev",
+  "type": "Bitki",
+  "image": "gorseller/mantarev.svg",
+  "heightCm": 110,
+  "weightKg": 21,
+  "likes": "Misafirler",
+  "description": "Kapısı herkese açıktır. Yağmur dinene kadar içinde bir karınca ailesi kalır."
+}

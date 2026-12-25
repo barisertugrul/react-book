@@ -1,0 +1,11 @@
+{
+  "id": 21,
+  "slug": "enginaz",
+  "name": "Enginaz",
+  "type": "Bitki",
+  "image": "gorseller/enginaz.svg",
+  "heightCm": 33,
+  "weightKg": 1.7,
+  "likes": "İltifat",
+  "description": "Nazlıdır, kalbine ulaşmak için yaprak yaprak ilerlemek gerekir. Değdiğini herkes söyler."
+}

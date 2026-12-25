@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "slug": "saksibaga",
+  "name": "Saksıbağa",
+  "type": "Toprak",
+  "image": "gorseller/saksibaga.svg",
+  "heightCm": 47,
+  "weightKg": 12.5,
+  "likes": "Bahar yağmuru",
+  "description": "Evini de bahçesini de sırtında taşır. Filizi çiçek açınca komşularını davet eder."
+}

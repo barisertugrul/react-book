@@ -1,0 +1,11 @@
+{
+  "id": 1,
+  "slug": "demli",
+  "name": "Demli",
+  "type": "Buhar",
+  "image": "gorseller/demli.svg",
+  "heightCm": 32,
+  "weightKg": 2.4,
+  "likes": "Açık çay",
+  "description": "Sabahları herkesten önce uyanır ve kapağını tıkırdatarak evi kaldırır. Canı sıkılınca koyulaşır."
+}

@@ -1,0 +1,11 @@
+{
+  "id": 14,
+  "slug": "kovakum",
+  "name": "Kovakum",
+  "type": "Toprak",
+  "image": "gorseller/kovakum.svg",
+  "heightCm": 30,
+  "weightKg": 5.6,
+  "likes": "Kumdan kaleler",
+  "description": "Gittiği her yere biraz sahil götürür. Halılar ondan pek hoşlanmaz."
+}

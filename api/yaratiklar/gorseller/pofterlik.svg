@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pofterlik</title>
+  <ellipse cx="120" cy="216" rx="98" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M66 96C44 60 44 22 62 18c18-2 26 36 24 72zM100 88c-2-38 10-72 28-68 18 6 10 46-6 78z" fill="#f7a8bd"/>
+  <path d="M66 82c-8-22-10-40-4-48 8 6 10 26 12 46zM108 80c2-22 8-38 16-44 4 12-2 30-8 46z" fill="#fde0e8" stroke="none"/>
+  <path d="M14 206c-6-14-4-24 4-28h198c12 4 14 20 6 28z" fill="#8a94b8"/>
+  <path d="M20 180c-10-56 22-98 72-98 46 0 70 36 78 98z" fill="#f7a8bd"/>
+  <path d="M170 180c-6-46-20-76-44-90 34 0 70 30 98 70 6 8 2 20-8 20z" fill="#7f5a83"/>
+  <rect x="10" y="172" width="216" height="16" rx="8" fill="#fff"/><path d="M118 86c30 14 46 46 52 86"/>
+  <circle cx="66" cy="130" r="8" fill="#2f2a44" stroke="none"/><circle cx="69" cy="127" r="2.6" fill="#fff" stroke="none"/><circle cx="112" cy="130" r="8" fill="#2f2a44" stroke="none"/><circle cx="115" cy="127" r="2.6" fill="#fff" stroke="none"/>
+  <ellipse cx="89" cy="142" rx="6" ry="4" fill="#d9486e" stroke-width="3"/>
+  <path d="M80 152c4.5 9 13.5 9 18 0"/>
+  <ellipse cx="48" cy="148" rx="8" ry="5" fill="#e87a98" stroke="none"/><ellipse cx="132" cy="148" rx="8" ry="5" fill="#e87a98" stroke="none"/>
+</svg>

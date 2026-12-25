@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fırıldak</title>
+  <ellipse cx="120" cy="216" rx="34" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M120 100v112" stroke-width="15"/><path d="M120 100v112" stroke="#d9a066" stroke-width="6"/>
+  <path d="M120 164c-24 0-34-10-36-26 20 0 34 8 36 26zM120 178c24 0 34-10 36-26-20 0-34 8-36 26z" fill="#8fce5a"/>
+  <path d="M120 90V12c30 4 46 30 46 50z" fill="#ef6f6c"/><path d="M120 90h78c-4 30-30 46-50 46z" fill="#f9c74f"/>
+  <path d="M120 90v78c-30-4-46-30-46-50z" fill="#4aa3d8"/><path d="M120 90H42c4-30 30-46 50-46z" fill="#9a6fd0"/>
+  <circle cx="120" cy="90" r="33" fill="#fff"/>
+  <circle cx="108" cy="86" r="6" fill="#2f2a44" stroke="none"/><circle cx="111" cy="83" r="2.6" fill="#fff" stroke="none"/><circle cx="132" cy="86" r="6" fill="#2f2a44" stroke="none"/><circle cx="135" cy="83" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M112 98c4 9 12 9 16 0"/>
+  <path d="M22 66c-6 16-6 32 0 46M218 66c6 16 6 32 0 46" stroke="#9fb4c7"/>
+</svg>

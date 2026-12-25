@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Damlagöz</title>
+  <ellipse cx="120" cy="216" rx="58" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M100 194v18h-14M140 194v18h14" stroke-width="7"/>
+  <path d="M56 140l-24 14M184 140l24-26" stroke-width="7"/>
+  <path d="M120 20c12 34 66 66 66 116 0 38-28 62-66 62s-66-24-66-62c0-50 54-82 66-116z" fill="#58b4e8"/>
+  <path d="M58 152c8 30 32 44 62 44s54-14 62-44c-22 24-102 24-124 0z" fill="#3a93ca" stroke="none"/>
+  <circle cx="120" cy="118" r="30" fill="#fff"/><circle cx="122" cy="120" r="15" fill="#f4b942"/><circle cx="123" cy="121" r="8" fill="#2f2a44" stroke="none"/><circle cx="127" cy="116" r="3" fill="#fff" stroke="none"/>
+  <path d="M108 164c6 9 18 9 24 0"/>
+  <path d="M76 104c4-10 8-16 14-23" stroke="#fff" stroke-width="7"/>
+</svg>

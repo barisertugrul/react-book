@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "slug": "yosunbas",
+  "name": "Yosunbaş",
+  "type": "Toprak",
+  "image": "gorseller/yosunbas.svg",
+  "heightCm": 54,
+  "weightKg": 38,
+  "likes": "Öğle uykusu",
+  "description": "Yılda en fazla üç adım atar. Üçüncü adımdan sonra dinlenmeyi hak ettiğini düşünür."
+}

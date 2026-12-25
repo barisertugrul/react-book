@@ -1,0 +1,11 @@
+{
+  "id": 8,
+  "slug": "semsiyen",
+  "name": "Şemsiyen",
+  "type": "Yağmur",
+  "image": "gorseller/semsiyen.svg",
+  "heightCm": 88,
+  "weightKg": 1.1,
+  "likes": "Kara bulutlar",
+  "description": "Yağmurda açılır, güneşte küser. En çok otobüste unutulmaktan korkar."
+}

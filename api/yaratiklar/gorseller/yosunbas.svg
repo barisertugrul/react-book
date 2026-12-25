@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Yosunbaş</title>
+  <ellipse cx="120" cy="216" rx="76" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M120 66c0-16-2-24-6-34"/>
+  <path d="M115 38c-22 4-34-6-36-22 20-4 34 4 36 22z" fill="#8fce5a"/>
+  <path d="M117 46c4-18 18-26 36-22 0 18-14 28-36 22z" fill="#6fb548"/>
+  <path d="M46 160l-20 16 6 14 24-8M194 160l20 16-6 14-24-8" fill="#8d93a6"/>
+  <path d="M78 196h28v16H74zM134 196h28l4 16h-32z" fill="#8d93a6"/>
+  <path d="M60 92l42-26 50 4 34 34 12 54-22 42H64l-22-40z" fill="#aab0c2"/>
+  <path d="M176 104h10l12 54-22 42h-53c34-14 54-46 53-96z" fill="#8d93a6" stroke="none"/>
+  <path d="M60 92l42-26 50 4 34 34 12 54-22 42H64l-22-40z"/>
+  <path d="M60 92l42-26 50 4 34 34 6 22c-8 10-18 8-22-2-4 16-20 16-25 2-5 12-21 13-26-1-5 16-23 16-27 1-6 12-20 12-24 0-4 8-14 8-20 2z" fill="#6fb548"/>
+  <circle cx="92" cy="92" r="4" fill="#a9de78" stroke="none"/><circle cx="126" cy="84" r="5" fill="#a9de78" stroke="none"/><circle cx="154" cy="98" r="4" fill="#a9de78" stroke="none"/>
+  <path d="M82 154h22M136 154h22" stroke-width="7"/>
+  <path d="M85 156a8 8 0 0 0 16 0zM139 156a8 8 0 0 0 16 0z" fill="#2f2a44" stroke-width="2"/>
+  <path d="M110 178c6 4 14 4 20 0"/>
+  <path d="M60 170l10 6-4 9"  stroke="#757b8f" stroke-width="4"/>
+</svg>

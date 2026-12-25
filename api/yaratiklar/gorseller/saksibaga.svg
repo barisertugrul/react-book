@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Saksıbağa</title>
+  <ellipse cx="118" cy="216" rx="84" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M126 58c0-14 2-20 6-28"/>
+  <path d="M130 32c-16 4-28-2-32-16 16-6 30 0 32 16z" fill="#8fce5a"/>
+  <path d="M132 34c2-16 14-24 32-20 0 16-12 26-32 20z" fill="#6fb548"/>
+  <path d="M92 176h30v36H88zM166 176h28l6 36h-34z" fill="#9ccb6b"/>
+  <path d="M204 164c16 0 24 6 28 16-12 4-24 4-32-2z" fill="#9ccb6b"/>
+  <path d="M94 80h100l16 100H80z" fill="#d9794a"/>
+  <path d="M170 82h24l16 98h-50c10-30 14-64 10-98z" fill="#b95f35" stroke="none"/>
+  <path d="M94 80h100l16 100H80z"/>
+  <path d="M84 58h120v24H84z" fill="#e8925f"/>
+  <path d="M20 138c0-22 14-36 34-36s34 14 34 36v14c0 16-14 28-34 28s-34-12-34-28z" fill="#9ccb6b"/>
+  <circle cx="40" cy="134" r="7" fill="#2f2a44" stroke="none"/><circle cx="43" cy="131" r="2.6" fill="#fff" stroke="none"/><circle cx="68" cy="134" r="7" fill="#2f2a44" stroke="none"/><circle cx="71" cy="131" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M45 150c4.5 9 13.5 9 18 0"/>
+  <ellipse cx="35" cy="148" rx="8" ry="5" fill="#f7a08c" stroke="none"/><ellipse cx="73" cy="148" rx="8" ry="5" fill="#f7a08c" stroke="none"/>
+</svg>

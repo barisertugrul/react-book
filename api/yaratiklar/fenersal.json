@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "slug": "fenersal",
+  "name": "Fenersal",
+  "type": "Işık",
+  "image": "gorseller/fenersal.svg",
+  "heightCm": 41,
+  "weightKg": 6.2,
+  "likes": "Gece yürüyüşü",
+  "description": "Kaybolan yolculara yol gösterir. Yolu bilir, ama varması biraz zaman alır."
+}

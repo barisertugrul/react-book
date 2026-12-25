@@ -1,0 +1,11 @@
+{
+  "id": 22,
+  "slug": "kagitkus",
+  "name": "Kâğıtkuş",
+  "type": "Rüzgâr",
+  "image": "gorseller/kagitkus.svg",
+  "heightCm": 16,
+  "weightKg": 0.1,
+  "likes": "Temiz sayfalar",
+  "description": "Bir defter sayfasından doğdu. Kanadının altında hâlâ yarım kalmış bir çarpma işlemi var."
+}

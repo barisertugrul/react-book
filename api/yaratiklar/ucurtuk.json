@@ -1,0 +1,11 @@
+{
+  "id": 10,
+  "slug": "ucurtuk",
+  "name": "Uçurtuk",
+  "type": "Rüzgâr",
+  "image": "gorseller/ucurtuk.svg",
+  "heightCm": 95,
+  "weightKg": 0.3,
+  "likes": "Uzun ipler",
+  "description": "İpi bırakılınca özgür kalır, akşam olunca eve kendi döner."
+}

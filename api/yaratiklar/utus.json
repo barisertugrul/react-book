@@ -1,0 +1,11 @@
+{
+  "id": 5,
+  "slug": "utus",
+  "name": "Ütüş",
+  "type": "Buhar",
+  "image": "gorseller/utus.svg",
+  "heightCm": 28,
+  "weightKg": 1.9,
+  "likes": "Düz çizgiler",
+  "description": "Kırışık gördü mü dayanamaz. Haritadaki dağları bile düzeltmeye kalkar."
+}

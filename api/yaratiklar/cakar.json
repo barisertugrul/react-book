@@ -1,0 +1,11 @@
+{
+  "id": 15,
+  "slug": "cakar",
+  "name": "Çakar",
+  "type": "Işık",
+  "image": "gorseller/cakar.svg",
+  "heightCm": 210,
+  "weightKg": 95,
+  "likes": "Açık deniz",
+  "description": "Gemilere göz kırpar. Gemiler de ona düdük çalarak karşılık verir."
+}

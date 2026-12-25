@@ -1,0 +1,11 @@
+{
+  "id": 4,
+  "slug": "cisel",
+  "name": "Çisel",
+  "type": "Yağmur",
+  "image": "gorseller/cisel.svg",
+  "heightCm": 63,
+  "weightKg": 0.8,
+  "likes": "Su birikintisi",
+  "description": "Kendi yağmurunda ıslanmamak için çizme giyer. Güldüğünde gökkuşağı çıkar."
+}

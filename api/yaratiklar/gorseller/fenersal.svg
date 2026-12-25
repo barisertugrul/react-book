@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Fenersal</title>
+  <ellipse cx="118" cy="216" rx="88" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <circle cx="142" cy="116" r="84" fill="#ffe08a" fill-opacity=".35" stroke="none"/>
+  <path d="M46 126l-10-34M66 124l4-36"/>
+  <circle cx="35" cy="86" r="8" fill="#ffd34d"/><circle cx="71" cy="81" r="8" fill="#ffd34d"/>
+  <path d="M30 148c0-18 12-28 28-28s28 12 28 28v24h92c22 0 34 16 42 38H70c-26 0-40-22-40-62z" fill="#5cb8b2"/>
+  <path d="M64 206h146c-4-8-8-14-14-18-40 8-90 10-142 6 3 5 6 9 10 12z" fill="#3f9a95" stroke="none"/>
+  <path d="M126 50c0-24 36-24 36 0" />
+  <path d="M116 64c4-12 14-16 28-16s24 4 28 16z" fill="#7a5bb0"/>
+  <path d="M106 64h76l12 104H94z" fill="#ffd34d"/>
+  <path d="M130 64l-5 104M158 64l5 104" stroke-width="4"/>
+  <path d="M144 88c16 18 20 30 14 42-5 11-23 11-28 0-5-13 6-19 14-42z" fill="#ff8a3c"/>
+  <path d="M144 114c7 9 8 14 5 19-3 4-8 4-11 0-2-6 3-10 6-19z" fill="#fff3c4" stroke="none"/>
+  <path d="M90 168h108v14H90z" fill="#7a5bb0"/>
+  <circle cx="46" cy="148" r="7" fill="#2f2a44" stroke="none"/><circle cx="70" cy="148" r="7" fill="#2f2a44" stroke="none"/>
+  <circle cx="48" cy="145" r="2.4" fill="#fff" stroke="none"/><circle cx="72" cy="145" r="2.4" fill="#fff" stroke="none"/>
+  <path d="M51 163c4 5 10 5 14 0"/>
+</svg>

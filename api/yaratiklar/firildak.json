@@ -1,0 +1,11 @@
+{
+  "id": 18,
+  "slug": "firildak",
+  "name": "Fırıldak",
+  "type": "Rüzgâr",
+  "image": "gorseller/firildak.svg",
+  "heightCm": 45,
+  "weightKg": 0.2,
+  "likes": "Esinti",
+  "description": "Başı hiç dönmez, ama ona bakanlarınki döner. Rüzgâr kesilince sohbete başlar."
+}
