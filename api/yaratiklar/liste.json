@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "slug": "demli",
+    "name": "Demli",
+    "type": "Buhar",
+    "image": "gorseller/demli.svg"
+  },
+  {
+    "id": 2,
+    "slug": "yosunbas",
+    "name": "Yosunbaş",
+    "type": "Toprak",
+    "image": "gorseller/yosunbas.svg"
+  },
+  {
+    "id": 3,
+    "slug": "fenersal",
+    "name": "Fenersal",
+    "type": "Işık",
+    "image": "gorseller/fenersal.svg"
+  },
+  {
+    "id": 4,
+    "slug": "cisel",
+    "name": "Çisel",
+    "type": "Yağmur",
+    "image": "gorseller/cisel.svg"
+  },
+  {
+    "id": 5,
+    "slug": "utus",
+    "name": "Ütüş",
+    "type": "Buhar",
+    "image": "gorseller/utus.svg"
+  },
+  {
+    "id": 6,
+    "slug": "saksibaga",
+    "name": "Saksıbağa",
+    "type": "Toprak",
+    "image": "gorseller/saksibaga.svg"
+  },
+  {
+    "id": 7,
+    "slug": "ampulcuk",
+    "name": "Ampulcuk",
+    "type": "Işık",
+    "image": "gorseller/ampulcuk.svg"
+  },
+  {
+    "id": 8,
+    "slug": "semsiyen",
+    "name": "Şemsiyen",
+    "type": "Yağmur",
+    "image": "gorseller/semsiyen.svg"
+  },
+  {
+    "id": 9,
+    "slug": "kaktuy",
+    "name": "Kaktüy",
+    "type": "Bitki",
+    "image": "gorseller/kaktuy.svg"
+  },
+  {
+    "id": 10,
+    "slug": "ucurtuk",
+    "name": "Uçurtuk",
+    "type": "Rüzgâr",
+    "image": "gorseller/ucurtuk.svg"
+  },
+  {
+    "id": 11,
+    "slug": "davulcan",
+    "name": "Davulcan",
+    "type": "Ses",
+    "image": "gorseller/davulcan.svg"
+  },
+  {
+    "id": 12,
+    "slug": "tiktak",
+    "name": "Tiktak",
+    "type": "Gece",
+    "image": "gorseller/tiktak.svg"
+  },
+  {
+    "id": 13,
+    "slug": "tencerik",
+    "name": "Tencerik",
+    "type": "Buhar",
+    "image": "gorseller/tencerik.svg"
+  },
+  {
+    "id": 14,
+    "slug": "kovakum",
+    "name": "Kovakum",
+    "type": "Toprak",
+    "image": "gorseller/kovakum.svg"
+  },
+  {
+    "id": 15,
+    "slug": "cakar",
+    "name": "Çakar",
+    "type": "Işık",
+    "image": "gorseller/cakar.svg"
+  },
+  {
+    "id": 16,
+    "slug": "damlagoz",
+    "name": "Damlagöz",
+    "type": "Yağmur",
+    "image": "gorseller/damlagoz.svg"
+  },
+  {
+    "id": 17,
+    "slug": "mantarev",
+    "name": "Mantarev",
+    "type": "Bitki",
+    "image": "gorseller/mantarev.svg"
+  },
+  {
+    "id": 18,
+    "slug": "firildak",
+    "name": "Fırıldak",
+    "type": "Rüzgâr",
+    "image": "gorseller/firildak.svg"
+  },
+  {
+    "id": 19,
+    "slug": "gramofil",
+    "name": "Gramofil",
+    "type": "Ses",
+    "image": "gorseller/gramofil.svg"
+  },
+  {
+    "id": 20,
+    "slug": "yastikus",
+    "name": "Yastıkuş",
+    "type": "Gece",
+    "image": "gorseller/yastikus.svg"
+  },
+  {
+    "id": 21,
+    "slug": "enginaz",
+    "name": "Enginaz",
+    "type": "Bitki",
+    "image": "gorseller/enginaz.svg"
+  },
+  {
+    "id": 22,
+    "slug": "kagitkus",
+    "name": "Kâğıtkuş",
+    "type": "Rüzgâr",
+    "image": "gorseller/kagitkus.svg"
+  },
+  {
+    "id": 23,
+    "slug": "radyobit",
+    "name": "Radyobit",
+    "type": "Ses",
+    "image": "gorseller/radyobit.svg"
+  },
+  {
+    "id": 24,
+    "slug": "pofterlik",
+    "name": "Pofterlik",
+    "type": "Gece",
+    "image": "gorseller/pofterlik.svg"
+  }
+]

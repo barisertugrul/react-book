@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kovakum</title>
+  <ellipse cx="120" cy="216" rx="66" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M96 194v18h-14M144 194v18h14" stroke-width="7"/>
+  <path d="M62 92C50 20 190 20 178 92" stroke="#2f2a44" stroke-width="15"/>
+  <path d="M62 92C50 20 190 20 178 92" stroke="#fff" stroke-width="5"/>
+  <path d="M58 94c14-24 32-16 40-28 10-14 34-14 44 0 8 12 26 4 40 28z" fill="#f3d58a"/>
+  <circle cx="104" cy="82" r="3" fill="#c9a24e" stroke="none"/><circle cx="132" cy="76" r="3" fill="#c9a24e" stroke="none"/><circle cx="148" cy="86" r="3" fill="#c9a24e" stroke="none"/>
+  <path d="M50 94h140l-18 92c-2 8-6 12-14 12H82c-8 0-12-4-14-12z" fill="#4aa3d8"/>
+  <path d="M50 94h140l-4 20H54z" fill="#f4d04e"/>
+  <circle cx="96" cy="142" r="8" fill="#2f2a44" stroke="none"/><circle cx="99" cy="139" r="2.6" fill="#fff" stroke="none"/><circle cx="144" cy="142" r="8" fill="#2f2a44" stroke="none"/><circle cx="147" cy="139" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M108 158c6 9 18 9 24 0"/>
+  <ellipse cx="80" cy="160" rx="8" ry="5" fill="#f5b5c0" stroke="none"/><ellipse cx="160" cy="160" rx="8" ry="5" fill="#f5b5c0" stroke="none"/>
+</svg>

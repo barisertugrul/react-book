@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Demli</title>
+  <ellipse cx="120" cy="216" rx="66" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M108 50c-10-10 8-16 0-28M130 46c-9-9 7-14 0-25" stroke="#9fb4c7"/>
+  <path d="M176 116c36-10 42 46-6 50" stroke="#2f2a44" stroke-width="19"/>
+  <path d="M176 116c36-10 42 46-6 50" stroke="#c8452f" stroke-width="9"/>
+  <path d="M66 150c-26-2-22-38-46-44l10-12c30 4 32 22 44 24z" fill="#e2593f"/>
+  <path d="M92 196v14h-16M148 196v14h16" stroke-width="7"/>
+  <path d="M120 84c44 0 64 28 64 62 0 36-26 54-64 54s-64-18-64-54c0-34 20-62 64-62z" fill="#e2593f"/>
+  <path d="M66 176c12 16 30 21 54 21s42-5 54-21c-30 8-78 8-108 0z" fill="#c8452f" stroke="none"/>
+  <path d="M78 90c4-20 22-28 42-28s38 8 42 28c-24 9-60 9-84 0z" fill="#f4b942"/>
+  <circle cx="120" cy="57" r="8" fill="#e2593f"/>
+  <circle cx="97" cy="134" r="8" fill="#2f2a44" stroke="none"/><circle cx="143" cy="134" r="8" fill="#2f2a44" stroke="none"/>
+  <circle cx="100" cy="131" r="2.6" fill="#fff" stroke="none"/><circle cx="146" cy="131" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M108 149c6 9 18 9 24 0"/>
+  <ellipse cx="82" cy="150" rx="8" ry="5" fill="#f7a08c" stroke="none"/><ellipse cx="158" cy="150" rx="8" ry="5" fill="#f7a08c" stroke="none"/>
+</svg>

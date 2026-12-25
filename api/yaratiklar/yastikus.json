@@ -1,0 +1,11 @@
+{
+  "id": 20,
+  "slug": "yastikus",
+  "name": "Yastıkuş",
+  "type": "Gece",
+  "image": "gorseller/yastikus.svg",
+  "heightCm": 38,
+  "weightKg": 0.9,
+  "likes": "Ninniler",
+  "description": "Uçmayı bilir, ama havalanmadan uyuyakalır. Rüyasında çok uzaklara gider."
+}

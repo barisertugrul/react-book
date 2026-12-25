@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "slug": "kaktuy",
+  "name": "Kaktüy",
+  "type": "Bitki",
+  "image": "gorseller/kaktuy.svg",
+  "heightCm": 72,
+  "weightKg": 9.4,
+  "likes": "Uzaktan selam",
+  "description": "Sarılmayı çok sever, ama sarılan pek bulamaz. Bıyığıyla gurur duyar."
+}

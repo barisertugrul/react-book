@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Davulcan</title>
+  <ellipse cx="120" cy="216" rx="66" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M96 194v18h-14M144 194v18h14" stroke-width="7"/>
+  <path d="M54 134L22 92M186 134l32-42" stroke-width="7"/><path d="M8 62l34 50M232 62l-34 50" stroke-width="8" stroke="#a9693c"/>
+  <circle cx="9" cy="62" r="7" fill="#f3d58a"/><circle cx="231" cy="62" r="7" fill="#f3d58a"/>
+  <path d="M52 82h136v88c0 16-30 28-68 28s-68-12-68-28z" fill="#d9486e"/>
+  <path d="M52 156c0 36 136 36 136 0v14c0 16-30 28-68 28s-68-12-68-28z" fill="#f4d04e"/>
+  <ellipse cx="120" cy="82" rx="68" ry="24" fill="#fbeed3"/>
+  <path d="M54 96c14 26 118 26 132 0" stroke="#f4d04e" stroke-width="6"/>
+  <circle cx="98" cy="138" r="8" fill="#2f2a44" stroke="none"/><circle cx="101" cy="135" r="2.6" fill="#fff" stroke="none"/><circle cx="142" cy="138" r="8" fill="#2f2a44" stroke="none"/><circle cx="145" cy="135" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M108 152h24c0 18-24 18-24 0z" fill="#fff"/>
+  <ellipse cx="78" cy="154" rx="8" ry="5" fill="#f7a08c" stroke="none"/><ellipse cx="162" cy="154" rx="8" ry="5" fill="#f7a08c" stroke="none"/>
+</svg>

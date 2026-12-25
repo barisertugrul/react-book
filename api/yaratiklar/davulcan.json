@@ -1,0 +1,11 @@
+{
+  "id": 11,
+  "slug": "davulcan",
+  "name": "Davulcan",
+  "type": "Ses",
+  "image": "gorseller/davulcan.svg",
+  "heightCm": 50,
+  "weightKg": 7.7,
+  "likes": "Düğünler",
+  "description": "Yürürken ritim tutar. Saklambaçta bugüne kadar hiç kazanamadı."
+}

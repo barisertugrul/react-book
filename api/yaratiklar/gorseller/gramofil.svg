@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Gramofil</title>
+  <ellipse cx="118" cy="216" rx="80" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M80 184v28h26v-28M150 184v28h26v-28" fill="#8a94b8"/>
+  <path d="M206 158c18 0 20 12 14 24" stroke-width="6"/>
+  <path d="M60 130h148v58H60z" fill="#a9693c"/><path d="M60 172h148v16H60z" fill="#87502b"/>
+  <ellipse cx="172" cy="126" rx="38" ry="8" fill="#2f2a44"/>
+  <path d="M76 92c0-26 20-42 44-42s44 16 44 42-20 46-44 46-44-20-44-46z" fill="#a8b2d6"/>
+  <path d="M150 62c30-14 48 6 44 32-4 24-26 30-40 20 8-16 8-36-4-52z" fill="#8a94b8"/>
+  <path d="M92 106c-14 34-34 30-38 8" stroke-width="23"/><path d="M92 106c-14 34-34 30-38 8" stroke="#f4b942" stroke-width="13"/>
+  <path d="M44 118L10 76c14-22 54-28 72-6l-18 48z" fill="#f4b942"/><path d="M10 76c12 10 58 8 72-6-18-22-58-16-72 6z" fill="#d18f1f"/>
+  <circle cx="108" cy="86" r="8" fill="#2f2a44" stroke="none"/><circle cx="111" cy="83" r="2.6" fill="#fff" stroke="none"/><circle cx="138" cy="86" r="8" fill="#2f2a44" stroke="none"/><circle cx="141" cy="83" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M118 108c4 9 12 9 16 0"/>
+  <ellipse cx="150" cy="104" rx="8" ry="5" fill="#f5b5c0" stroke="none"/><ellipse cx="150" cy="104" rx="8" ry="5" fill="#f5b5c0" stroke="none"/>
+</svg>

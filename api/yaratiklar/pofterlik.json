@@ -1,0 +1,11 @@
+{
+  "id": 24,
+  "slug": "pofterlik",
+  "name": "Pofterlik",
+  "type": "Gece",
+  "image": "gorseller/pofterlik.svg",
+  "heightCm": 14,
+  "weightKg": 0.4,
+  "likes": "Sıcak ayaklar",
+  "description": "Eşini kaybetmiştir ve her gece yatağın altında onu arar."
+}

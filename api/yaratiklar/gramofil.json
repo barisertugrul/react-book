@@ -1,0 +1,11 @@
+{
+  "id": 19,
+  "slug": "gramofil",
+  "name": "Gramofil",
+  "type": "Ses",
+  "image": "gorseller/gramofil.svg",
+  "heightCm": 130,
+  "weightKg": 64,
+  "likes": "Eski plaklar",
+  "description": "Duyduğu hiçbir şarkıyı unutmaz. Hortumuyla en alttaki notaya bile iner."
+}

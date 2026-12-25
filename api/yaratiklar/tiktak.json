@@ -1,0 +1,11 @@
+{
+  "id": 12,
+  "slug": "tiktak",
+  "name": "Tiktak",
+  "type": "Gece",
+  "image": "gorseller/tiktak.svg",
+  "heightCm": 26,
+  "weightKg": 1.5,
+  "likes": "Beş dakika daha",
+  "description": "Bütün gece uyumaz, herkesi tam vaktinde uyandırır. Pazar günleri çalmayı unutur."
+}

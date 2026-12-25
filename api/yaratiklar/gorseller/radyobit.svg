@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Radyobit</title>
+  <ellipse cx="120" cy="216" rx="84" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M84 194v18h-14M156 194v18h14" stroke-width="7"/>
+  <path d="M168 64l32-46" /><circle cx="201" cy="17" r="7" fill="#e2593f"/>
+  <path d="M76 64c0-26 60-26 60 0" stroke-width="7"/>
+  <rect x="24" y="64" width="192" height="132" rx="22" fill="#4fb3a5"/>
+  <rect x="40" y="80" width="106" height="78" rx="12" fill="#fbeed3"/>
+  <circle cx="182" cy="110" r="23" fill="#2f2a44"/><path d="M170 110h24M173 101h18M173 119h18" stroke="#8d93a6" stroke-width="3"/>
+  <circle cx="168" cy="158" r="9" fill="#f4b942"/><circle cx="196" cy="158" r="9" fill="#e2593f"/>
+  <path d="M44 178h96"/><path d="M96 170v16" stroke="#e2593f" stroke-width="6"/>
+  <circle cx="72" cy="110" r="8" fill="#2f2a44" stroke="none"/><circle cx="75" cy="107" r="2.6" fill="#fff" stroke="none"/><circle cx="114" cy="110" r="8" fill="#2f2a44" stroke="none"/><circle cx="117" cy="107" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M81 128c6 9 18 9 24 0"/>
+</svg>

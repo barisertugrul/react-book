@@ -1,0 +1,11 @@
+{
+  "id": 13,
+  "slug": "tencerik",
+  "name": "Tencerik",
+  "type": "Buhar",
+  "image": "gorseller/tencerik.svg",
+  "heightCm": 35,
+  "weightKg": 4.1,
+  "likes": "Kısık ateş",
+  "description": "Heyecanlanınca kapağı oynar. Sır saklayamaz, hemen taşar."
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kaktüy</title>
+  <ellipse cx="120" cy="216" rx="52" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M82 118H64c-14 0-22-8-22-22V82M158 104h16c14 0 22-8 22-22V66" stroke-width="29"/>
+  <path d="M82 118H64c-14 0-22-8-22-22V82M158 104h16c14 0 22-8 22-22V66" stroke="#5fae5b" stroke-width="19"/>
+  <path d="M78 170V90c0-30 18-44 42-44s42 14 42 44v80z" fill="#5fae5b"/>
+  <path d="M96 68v10M144 68v10M92 150v8M148 150v8M120 72v8" stroke="#d8f0c0" stroke-width="4"/>
+  <path d="M66 50c10-6 24-6 30-6l6-24c12-6 24-6 36 0l6 24c6 0 20 0 30 6-24 16-84 16-108 0z" fill="#d9a066"/><path d="M98 38c14 5 30 5 44 0" stroke="#e2593f" stroke-width="7"/>
+  <path d="M76 166h88l-10 46H86z" fill="#d9794a"/><path d="M70 160h100v16H70z" fill="#e8925f"/>
+  <circle cx="104" cy="104" r="8" fill="#2f2a44" stroke="none"/><circle cx="107" cy="101" r="2.6" fill="#fff" stroke="none"/><circle cx="136" cy="104" r="8" fill="#2f2a44" stroke="none"/><circle cx="139" cy="101" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M120 124c-8-8-20-6-26 6 10 4 20 4 26-2 6 6 16 6 26 2-6-12-18-14-26-6z" fill="#2f2a44" stroke-width="2"/>
+</svg>

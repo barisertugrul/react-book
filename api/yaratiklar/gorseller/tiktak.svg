@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Tiktak</title>
+  <ellipse cx="120" cy="216" rx="66" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M80 184l-18 28M160 184l18 28" stroke-width="9"/>
+  <path d="M120 40V24M106 22h28" stroke-width="7"/>
+  <path d="M46 74c-14-26 14-50 42-34zM194 74c14-26-14-50-42-34z" fill="#f4b942"/>
+  <circle cx="120" cy="120" r="80" fill="#5b6fb5"/><circle cx="120" cy="120" r="60" fill="#fbf6e6"/>
+  <path d="M120 68v8M120 164v8M68 120h8M164 120h8"/>
+  <circle cx="98" cy="110" r="8" fill="#2f2a44" stroke="none"/><circle cx="101" cy="107" r="2.6" fill="#fff" stroke="none"/><circle cx="142" cy="110" r="8" fill="#2f2a44" stroke="none"/><circle cx="145" cy="107" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M120 122l-22 18M120 122l30 12" stroke="#e2593f" stroke-width="6"/><circle cx="120" cy="122" r="6" fill="#e2593f"/>
+  <path d="M110 152c6 6 14 6 20 0"/>
+</svg>

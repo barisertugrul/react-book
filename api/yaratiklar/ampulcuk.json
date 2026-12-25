@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "slug": "ampulcuk",
+  "name": "Ampulcuk",
+  "type": "Işık",
+  "image": "gorseller/ampulcuk.svg",
+  "heightCm": 19,
+  "weightKg": 0.2,
+  "likes": "Parlak fikirler",
+  "description": "Birinin aklına iyi bir fikir gelince yanıverir. Sınav günlerinde çok yorulur."
+}

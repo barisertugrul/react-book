@@ -1,0 +1,11 @@
+{
+  "id": 23,
+  "slug": "radyobit",
+  "name": "Radyobit",
+  "type": "Ses",
+  "image": "gorseller/radyobit.svg",
+  "heightCm": 29,
+  "weightKg": 2.2,
+  "likes": "Uzak istasyonlar",
+  "description": "Havadan sudan konuşmaya bayılır. Hıçkırık tutunca frekansı kayar."
+}

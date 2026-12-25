@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Şemsiyen</title>
+  <ellipse cx="120" cy="216" rx="36" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M120 120v68c0 28 38 28 38 2" stroke-width="15"/><path d="M120 120v68c0 28 38 28 38 2" stroke="#d9a066" stroke-width="6"/>
+  <path d="M120 28V14" stroke-width="7"/>
+  <path d="M16 126c0-56 44-98 104-98s104 42 104 98c-12-14-30-14-42 0-14-14-28-14-41 0-12-12-30-12-42 0-13-14-27-14-41 0-12-14-30-14-42 0z" fill="#9a6fd0"/>
+  <path d="M120 30c-28 22-42 56-41 96 12-12 30-12 42 0 12-12 28-12 40 0 1-40-13-74-41-96z" fill="#c9a5ef"/>
+  <circle cx="102" cy="90" r="8" fill="#2f2a44" stroke="none"/><circle cx="105" cy="87" r="2.6" fill="#fff" stroke="none"/><circle cx="138" cy="90" r="8" fill="#2f2a44" stroke="none"/><circle cx="141" cy="87" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M111 104c4.5 9 13.5 9 18 0"/>
+  <ellipse cx="96" cy="106" rx="8" ry="5" fill="#f5a3c0" stroke="none"/><ellipse cx="144" cy="106" rx="8" ry="5" fill="#f5a3c0" stroke="none"/>
+  <path d="M40 150v14M66 166v14M190 150v14M208 170v14" stroke="#4a9bd8"/>
+</svg>

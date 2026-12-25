@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ampulcuk</title>
+  <circle cx="132" cy="104" r="88" fill="#ffe08a" fill-opacity=".35" stroke="none"/>
+  <ellipse cx="120" cy="216" rx="40" ry="8" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M178 92c26-34 56-22 50 2-4 18-28 22-48 16zM62 92C36 58 6 70 12 94c4 18 28 22 48 16z" fill="#d8eefa"/>
+  <path d="M100 40c-2-14-10-22-22-22M140 40c2-14 10-22 22-22"/>
+  <circle cx="76" cy="19" r="6" fill="#ff8a3c"/><circle cx="164" cy="19" r="6" fill="#ff8a3c"/>
+  <path d="M120 34c36 0 62 26 62 58 0 28-18 40-28 62H86c-10-22-28-34-28-62 0-32 26-58 62-58z" fill="#ffd84d"/>
+  <path d="M80 72c6-12 14-18 26-20" stroke="#fff" stroke-width="7"/>
+  <path d="M86 154h68v12H86zM90 166h60v12H90zM94 178h52l-14 20h-24z" fill="#aab0c2"/>
+  <circle cx="98" cy="98" r="8" fill="#2f2a44" stroke="none"/><circle cx="101" cy="95" r="2.6" fill="#fff" stroke="none"/><circle cx="142" cy="98" r="8" fill="#2f2a44" stroke="none"/><circle cx="145" cy="95" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M108 114c6 9 18 9 24 0"/>
+  <ellipse cx="82" cy="116" rx="8" ry="5" fill="#ff9f6b" stroke="none"/><ellipse cx="158" cy="116" rx="8" ry="5" fill="#ff9f6b" stroke="none"/>
+</svg>

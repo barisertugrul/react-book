@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Uçurtuk</title>
+  <path d="M120 164c-20 14 18 24 0 40s-26 10-34 22" />
+  <path d="M122 184l-22-10v20zM122 184l22-10v20z" fill="#f4b942"/><path d="M108 210l-18-12-2 20zM108 210l22-4-8 18z" fill="#4aa3d8"/>
+  <path d="M120 12l72 76-72 78-72-78z" fill="#ef6f6c"/>
+  <path d="M120 12l72 76h-72zM120 166L48 88h72z" fill="#f9c74f"/>
+  <path d="M50 94L18 78M190 94l32-20" stroke-width="7"/>
+  <circle cx="101" cy="68" r="8" fill="#2f2a44" stroke="none"/><circle cx="104" cy="65" r="2.6" fill="#fff" stroke="none"/><circle cx="139" cy="68" r="8" fill="#2f2a44" stroke="none"/><circle cx="142" cy="65" r="2.6" fill="#fff" stroke="none"/>
+  <path d="M106 98h28c0 20-28 20-28 0z" fill="#fff"/>
+</svg>

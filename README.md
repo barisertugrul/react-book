@@ -26,3 +26,5 @@ Komutlar Windows, macOS ve Linux'ta aynıdır.
 ## Lisans
 
 Kitabın kodları [MIT lisansıyla](LICENSE) yayımlanmıştır: Kendi projelerinizde, ticari olanlar da dahil, telif satırını koruyarak serbestçe kullanabilir, değiştirebilir ve dağıtabilirsiniz.
+
+`api/yaratiklar` klasöründeki çizimler ve metinler bu lisansın dışındadır; kullanım hakkı o klasörün [README dosyasında](api/yaratiklar/README.md) yazılıdır.

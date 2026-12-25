@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" stroke="#2f2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Çisel</title>
+  <ellipse cx="120" cy="218" rx="60" ry="7" fill="#2f2a44" fill-opacity=".12" stroke="none"/>
+  <path d="M92 146v32M148 146v32" stroke-width="8"/>
+  <path d="M80 172h24v38H62c-2-14 6-18 18-20zM136 172h24v18c12 2 20 6 18 20h-42z" fill="#f4b942"/>
+  <path d="M80 181h24M136 181h24" stroke-width="4"/>
+  <path d="M62 154c-26 0-40-16-40-34s14-32 32-32c2-26 22-42 46-42 18 0 32 8 40 22 30-6 50 10 52 32 18 2 28 12 28 26 0 18-14 28-32 28z" fill="#cfe6f7"/>
+  <path d="M62 151c-20 0-32-9-36-22 24 10 158 14 190 0-2 14-14 22-28 22z" fill="#a9cdea" stroke="none"/>
+  <path d="M72 82c4-10 12-16 22-17" stroke="#fff" stroke-width="7"/>
+  <circle cx="98" cy="108" r="8" fill="#2f2a44" stroke="none"/><circle cx="142" cy="108" r="8" fill="#2f2a44" stroke="none"/>
+  <circle cx="101" cy="105" r="2.6" fill="#fff" stroke="none"/><circle cx="145" cy="105" r="2.6" fill="#fff" stroke="none"/>
+  <ellipse cx="120" cy="125" rx="7" ry="8" fill="#e2593f"/>
+  <ellipse cx="80" cy="122" rx="8" ry="5" fill="#f5b5c0" stroke="none"/><ellipse cx="160" cy="122" rx="8" ry="5" fill="#f5b5c0" stroke="none"/>
+  <path d="M120 166c7 10 8 14 5 18s-8 3-10 0c-2-5 1-9 5-18z" fill="#4a9bd8" stroke-width="4"/>
+</svg>
