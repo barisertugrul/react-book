@@ -13,6 +13,8 @@ Her klasör, kitaptaki bir bölümün çalışan projesidir.
 | 5 | `bolum-05-skor-tahtasi` | Bölüm 3'teki alıştırmanın çözümü: ortak sıfırlamalı skor tahtası |
 | 6 | `bolum-06-canli-saat` | `useEffect` ve temizlik ile canlı saat |
 | 6 | `bolum-06-pomodoro` | `useEffect` ve `useRef` ile Pomodoro zamanlayıcısı |
+| 7 | `bolum-07-yaratik-atlasi` | İnternetten veri çekme, arama ve sayfalama ile yaratık atlası |
+| 7 | `bolum-07-doviz-takip` | Merkez Bankası kurları ve TL hesabı |
 
 React projelerini çalıştırmak için klasörün içinde:
 

@@ -1,0 +1,11 @@
+.error {
+  padding: 1rem;
+  text-align: center;
+  color: #991b1b;
+  background: #fee2e2;
+  border-radius: 1rem;
+}
+
+.error p {
+  margin-top: 0;
+}
