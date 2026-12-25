@@ -1,0 +1,27 @@
+.search {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 20rem;
+  margin: 0 auto 1.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.panel {
+  display: grid;
+  align-items: center;
+  min-height: 13rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.5rem;
+  background: white;
+  border-radius: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

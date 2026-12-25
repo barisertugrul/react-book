@@ -1,0 +1,29 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 1rem;
+}
+
+.table th,
+.table td {
+  padding: 0.625rem 1rem;
+  text-align: right;
+}
+
+.table th:first-child {
+  text-align: left;
+}
+
+.table tbody tr {
+  border-top: 1px solid #e2e8f0;
+}
+
+.table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.table small {
+  font-weight: normal;
+  color: #64748b;
+}

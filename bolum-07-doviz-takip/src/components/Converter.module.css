@@ -1,0 +1,31 @@
+.converter {
+  margin-top: 1.5rem;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  background: white;
+  border-radius: 1rem;
+}
+
+.converter h2 {
+  margin-top: 0;
+}
+
+.fields {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.fields input {
+  width: 7rem;
+}
+
+.total {
+  margin: 1rem 0;
+  font-size: 1.75rem;
+  font-weight: bold;
+}
+
+.converter small {
+  color: #64748b;
+}
